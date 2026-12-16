@@ -1,0 +1,95 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+paths:
+  /ambassador:
+    post:
+      operationId: askAmbassador
+      tags: [ambassador]
+      summary: Ask a source-grounded question about Shailaja
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AmbassadorQuestion"
+      responses:
+        "200":
+          description: Verified answer or exact unverified-information reply
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AmbassadorAnswer"
+        "400":
+          description: Invalid question
+        "429":
+          description: Too many requests
+        "503":
+          description: Chat temporarily unavailable
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+components:
+  schemas:
+    AmbassadorQuestion:
+      type: object
+      additionalProperties: false
+      required: [question]
+      properties:
+        question:
+          type: string
+          minLength: 1
+          maxLength: 600
+    AmbassadorSource:
+      type: object
+      required: [id, label, url, excerpt]
+      properties:
+        id:
+          type: string
+        label:
+          type: string
+        url:
+          type: string
+        excerpt:
+          type: string
+    AmbassadorAnswer:
+      type: object
+      required: [answer, sources, showContact, contactUrl]
+      properties:
+        answer:
+          type: string
+        sources:
+          type: array
+          items:
+            $ref: "#/components/schemas/AmbassadorSource"
+        showContact:
+          type: boolean
+        contactUrl:
+          type: string
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+

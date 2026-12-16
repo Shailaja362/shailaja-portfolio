@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Shailaja S — Full Stack Developer"
+description = "A privacy-safe, one-page visual resume for Shailaja S, highlighting verified full stack development projects, experience, and evidence-backed achievements."
+version = "1.0.0"
+id = "artifacts/shailaja-portfolio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21145
+
+[services.development]
+run = "pnpm --filter @workspace/shailaja-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shailaja-portfolio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/shailaja-portfolio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21145"
+BASE_PATH = "/"

@@ -1,0 +1,137 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5085 >>
+stream
+0.13 0.18 0.16 rg
+BT /F2 11 Tf 1 0 0 1 40 790 Tm (SHAILAJA S) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 770 Tm (Target role: Software Engineer - Backend) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 753 Tm (Full Stack Developer) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 736 Tm (LinkedIn: https://www.linkedin.com/in/shailaja-s-32075026a/) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 719 Tm (GitHub: https://github.com/Shailaja362) Tj ET
+BT /F2 11 Tf 1 0 0 1 40 694 Tm (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 674 Tm (Full Stack Developer and PHP Laravel Developer with 5 years of experience building, deploying and supporting) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 662 Tm (scalable, secure web applications using PHP, Laravel, Python/Django, Angular, React, Node.js, MySQL and) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 650 Tm (PostgreSQL. Strong in REST API design, JWT/OAuth/MFA authentication, RBAC, payment gateway integration) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 638 Tm (\(Razorpay, Cashfree\), SQL optimization, Docker and CI/CD on AWS.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 621 Tm (Delivered 8+ production systems end to end across e-commerce, subscription delivery, research admissions,) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 609 Tm (events, examination management, inventory/POS and college ERP/LMS.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 592 Tm (Automated examination processing to reduce manual effort by about 60%; led a 5-member team delivering POS,) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 580 Tm (HRM, Product and Quotation modules from requirements to deployment.) Tj ET
+BT /F2 11 Tf 1 0 0 1 40 555 Tm (TECHNICAL SKILLS) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 535 Tm (Languages: PHP, Python, JavaScript, TypeScript.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 518 Tm (Backend: Laravel, Eloquent ORM, Queues & Jobs, Migrations, Django, Django REST Framework, Node.js,) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 506 Tm (Express.js, RESTful APIs, Third-party API integration.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 489 Tm (Engineering practices: Debugging, Code review, Unit testing, UAT, Technical documentation, Agile/Scrum.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 472 Tm (Databases & performance: MySQL, PostgreSQL, Query optimization, Indexing, Schema design.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 455 Tm (Delivery & cloud: Docker, AWS EC2, AWS S3, AWS RDS, AWS IAM, GitHub Actions, CI/CD, Nginx, Linux.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 438 Tm (Security: JWT, OAuth 2.0, MFA, RBAC, Role-based permissions, XSS prevention, CSRF prevention, SQL injection) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 426 Tm (prevention.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 409 Tm (Frontend: Angular, React.js, jQuery, AJAX, HTML5, CSS3, Bootstrap, Responsive design.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 392 Tm (Tools & integrations: Git, GitHub, Postman, Razorpay, Cashfree, Google Maps, Push notifications.) Tj ET
+BT /F2 11 Tf 1 0 0 1 40 367 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 347 Tm (Full Stack Developer | RankYouHigher | 2025 - Present) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 330 Tm (Owned Angular/React frontends, Laravel and Node.js/Express APIs, database design and deployment. Built a) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 318 Tm (PhD/research application portal, student event management, subscription delivery and B2B/B2C commerce) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 306 Tm (applications.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 289 Tm (Developed the Student Event Management System with Angular, Python, Django and Django REST Framework,) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 277 Tm (including Django ORM data models and migrations, Cashfree payments and GitHub Actions CI/CD.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 260 Tm (SAARC Masts Tech Pvt Ltd | Sep 2023 - 2025) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 243 Tm (Associate Developer - Examination Management System \(COE\) | Jan 2025) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 226 Tm (Built exam fees, timetabling, hall tickets, hall planning, marks processing and results in Laravel/MySQL.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 214 Tm (Automated mark conversion, normalization and transcripts, cutting manual processing effort by about 60%.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 202 Tm (Secured result access with MFA, OAuth and JWT; handled reporting, code reviews, debugging, production support) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 190 Tm (and continuous enhancement.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 173 Tm (Associate Developer - Inventory Management System | Aug 2024 - Jan 2025) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 156 Tm (Led a 5-member team delivering POS, HRM, Product and Quotation modules. Built Docker environments, optimized) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 144 Tm (SQL queries; implemented MFA with JWT/OAuth and strengthened RBAC.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 127 Tm (Associate Developer - College ERP / LMS | Sep 2023 - Aug 2024) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 110 Tm (Developed Laravel LMS modules for admission/enquiry, events, library barcode and QR gate-pass modules,) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 98 Tm (token-authenticated mobile APIs and a custom jQuery photo-capture feature without third-party libraries.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 81 Tm (eSales Technologies Pvt Ltd | Apr 2022 - Aug 2023) Tj ET
+BT /F1 8 Tf 1 0 0 1 40 28 Tm (Shailaja S | Backend Engineering Portfolio - Page 1 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4762 >>
+stream
+0.13 0.18 0.16 rg
+BT /F1 9 Tf 1 0 0 1 40 790 Tm (Trainee Software Engineer - SchoolSoft ERP | Nov 2022 - Aug 2023) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 773 Tm (Developed payroll, salary calculation, payslips, staff attendance and fee configuration using PHP, jQuery and) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 761 Tm (PostgreSQL; supported UAT and releases.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 744 Tm (Trainee Software Engineer - Payment CRM | Apr 2022 - Oct 2022) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 727 Tm (Performed UAT and Postman API testing for Vtiger CRM; prepared documentation, release notes and code-review) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 715 Tm (reports.) Tj ET
+BT /F2 11 Tf 1 0 0 1 40 690 Tm (SELECTED PROJECTS - ORDERED FOR BACKEND ENGINEERING) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 670 Tm (1. NASA - Student Event Management System \(Website & App\) | Python, Django, Django REST) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 658 Tm (Framework, Angular, Cashfree, GitHub Actions) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 641 Tm (What I did: Built REST APIs with Python, Django and Django REST Framework, using the Django ORM for data) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 629 Tm (models and migrations. Implemented event registration, Cashfree payments, attendance tracking, certificates) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 617 Tm (and role-based dashboards.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 600 Tm (Result: Delivered student-event website and app functionality with automated CI/CD deployment through GitHub) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 588 Tm (Actions.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 571 Tm (2. Inventory Management System \(IMS\) | SQL, Docker, JWT, OAuth, MFA, RBAC) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 554 Tm (What I did: Led a 5-member team delivering POS, HRM, Product and Quotation modules from requirement analysis) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 542 Tm (to deployment. Built Dockerized development and deployment environments, optimized SQL queries, implemented) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 530 Tm (MFA with JWT/OAuth and strengthened RBAC.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 513 Tm (Result: Improved response times and stability through SQL query optimization and consistent Dockerized) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 501 Tm (releases.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 484 Tm (3. Examination Management Portal \(COE\) | Laravel, MySQL, REST APIs, JWT, OAuth, MFA) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 467 Tm (What I did: Built exam fees, timetables, hall tickets, hall planning, marks processing and secure result) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 455 Tm (publishing. Handled code reviews, debugging, production support and continuous enhancement.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 438 Tm (Result: Automated mark conversion, normalization and transcript generation, cutting manual processing effort) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 426 Tm (by about 60%.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 409 Tm (4. PhD / Research Application Portal | Angular, Node.js, Express, Razorpay) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 392 Tm (What I did: Built applicant registration, research proposal and document submission, application status) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 380 Tm (tracking, and Razorpay payments with receipts. Built applicant, reviewer and admin dashboards with role-based) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 368 Tm (permissions.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 351 Tm (Result: Enabled application review, evaluation and shortlisting with role-controlled access.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 334 Tm (5. B2B & B2C E-Commerce Platform | Laravel, MySQL, React/Angular, REST APIs, JWT) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 317 Tm (What I did: Built catalog, search, cart, checkout, payments and order tracking, plus admin management for) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 305 Tm (products, inventory and orders.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 288 Tm (Result: Delivered retail and wholesale ordering, including customer-group pricing, bulk orders and minimum) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 276 Tm (order quantities.) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 259 Tm (6. Subscription Milk & Grocery Delivery Platform | Laravel, MySQL, JWT, AWS S3, Google) Tj ET
+BT /F2 9.5 Tf 1 0 0 1 40 247 Tm (Maps) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 230 Tm (What I did: Built subscriptions, recurring orders, delivery scheduling, JWT-secured REST APIs, RBAC, push) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 218 Tm (notifications and AWS S3 storage.) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 201 Tm (Result: Enabled recurring orders and scheduled delivery.) Tj ET
+BT /F2 11 Tf 1 0 0 1 40 176 Tm (EDUCATION) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 156 Tm (Full-Stack Software Engineering Program | Mailam Engineering College, Mailam | 2021 - 2022) Tj ET
+BT /F1 9 Tf 1 0 0 1 40 139 Tm (B.Sc. Physics | Jawaharlal Nehru College for Women, Ulundurpet | 2019 - 2021) Tj ET
+BT /F1 8 Tf 1 0 0 1 40 28 Tm (Shailaja S | Backend Engineering Portfolio - Page 2 of 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000005539 00000 n 
+0000005675 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10489
+%%EOF

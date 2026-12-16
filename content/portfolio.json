@@ -1,0 +1,201 @@
+{
+  "targetRole": "Software Engineer - Backend",
+  "professionalTitle": "Full Stack Developer",
+  "summary": "Full Stack Developer and PHP Laravel Developer with 5 years of experience building, deploying and supporting scalable, secure web applications using PHP, Laravel, Python/Django, Angular, React, Node.js, MySQL and PostgreSQL. Strong in REST API design, JWT/OAuth/MFA authentication, RBAC, payment gateway integration (Razorpay, Cashfree), SQL optimization, Docker and CI/CD on AWS.",
+  "featuredSkills": [
+    "PHP",
+    "Laravel",
+    "Python",
+    "Django",
+    "Node.js",
+    "Angular"
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": [
+        "PHP",
+        "Python",
+        "JavaScript",
+        "TypeScript"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "Laravel",
+        "Eloquent ORM",
+        "Queues & Jobs",
+        "Migrations",
+        "Django",
+        "Django REST Framework",
+        "Node.js",
+        "Express.js",
+        "RESTful APIs",
+        "Third-party API integration"
+      ]
+    },
+    {
+      "category": "Engineering practices",
+      "items": [
+        "Debugging",
+        "Code review",
+        "Unit testing",
+        "UAT",
+        "Technical documentation",
+        "Agile/Scrum"
+      ]
+    },
+    {
+      "category": "Databases & performance",
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "Query optimization",
+        "Indexing",
+        "Schema design"
+      ]
+    },
+    {
+      "category": "Delivery & cloud",
+      "items": [
+        "Docker",
+        "AWS EC2",
+        "AWS S3",
+        "AWS RDS",
+        "AWS IAM",
+        "GitHub Actions",
+        "CI/CD",
+        "Nginx",
+        "Linux"
+      ]
+    },
+    {
+      "category": "Security",
+      "items": [
+        "JWT",
+        "OAuth 2.0",
+        "MFA",
+        "RBAC",
+        "Role-based permissions",
+        "XSS prevention",
+        "CSRF prevention",
+        "SQL injection prevention"
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        "Angular",
+        "React.js",
+        "jQuery",
+        "AJAX",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "Responsive design"
+      ]
+    },
+    {
+      "category": "Tools & integrations",
+      "items": [
+        "Git",
+        "GitHub",
+        "Postman",
+        "Razorpay",
+        "Cashfree",
+        "Google Maps",
+        "Push notifications"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "events",
+      "name": "NASA - Student Event Management System (Website & App)",
+      "domain": "Python / Django backend",
+      "stack": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "Angular",
+        "Cashfree",
+        "GitHub Actions"
+      ],
+      "did": "Built REST APIs with Python, Django and Django REST Framework, using the Django ORM for data models and migrations. Implemented event registration, Cashfree payments, attendance tracking, certificates and role-based dashboards.",
+      "result": "Delivered student-event website and app functionality with automated CI/CD deployment through GitHub Actions."
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory Management System (IMS)",
+      "domain": "Performance & delivery",
+      "stack": [
+        "SQL",
+        "Docker",
+        "JWT",
+        "OAuth",
+        "MFA",
+        "RBAC"
+      ],
+      "did": "Led a 5-member team delivering POS, HRM, Product and Quotation modules from requirement analysis to deployment. Built Dockerized development and deployment environments, optimized SQL queries, implemented MFA with JWT/OAuth and strengthened RBAC.",
+      "result": "Improved response times and stability through SQL query optimization and consistent Dockerized releases."
+    },
+    {
+      "id": "exams",
+      "name": "Examination Management Portal (COE)",
+      "domain": "Automation & production support",
+      "stack": [
+        "Laravel",
+        "MySQL",
+        "REST APIs",
+        "JWT",
+        "OAuth",
+        "MFA"
+      ],
+      "did": "Built exam fees, timetables, hall tickets, hall planning, marks processing and secure result publishing. Handled code reviews, debugging, production support and continuous enhancement.",
+      "result": "Automated mark conversion, normalization and transcript generation, cutting manual processing effort by about 60%.",
+      "metric": true
+    },
+    {
+      "id": "research",
+      "name": "PhD / Research Application Portal",
+      "domain": "Node.js APIs & access control",
+      "stack": [
+        "Angular",
+        "Node.js",
+        "Express",
+        "Razorpay"
+      ],
+      "did": "Built applicant registration, research proposal and document submission, application status tracking, and Razorpay payments with receipts. Built applicant, reviewer and admin dashboards with role-based permissions.",
+      "result": "Enabled application review, evaluation and shortlisting with role-controlled access."
+    },
+    {
+      "id": "commerce",
+      "name": "B2B & B2C E-Commerce Platform",
+      "domain": "Commerce",
+      "stack": [
+        "Laravel",
+        "MySQL",
+        "React/Angular",
+        "REST APIs",
+        "JWT"
+      ],
+      "did": "Built catalog, search, cart, checkout, payments and order tracking, plus admin management for products, inventory and orders.",
+      "result": "Delivered retail and wholesale ordering, including customer-group pricing, bulk orders and minimum order quantities."
+    },
+    {
+      "id": "subscriptions",
+      "name": "Subscription Milk & Grocery Delivery Platform",
+      "domain": "Subscriptions",
+      "stack": [
+        "Laravel",
+        "MySQL",
+        "JWT",
+        "AWS S3",
+        "Google Maps"
+      ],
+      "did": "Built subscriptions, recurring orders, delivery scheduling, JWT-secured REST APIs, RBAC, push notifications and AWS S3 storage.",
+      "result": "Enabled recurring orders and scheduled delivery."
+    }
+  ]
+}

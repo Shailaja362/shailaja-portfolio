@@ -1,0 +1,10 @@
+node_modules
+
+# Private source documents (original resumes contain phone/email) — never publish
+attached_assets/
+
+# Build output and local artifacts
+dist/
+*.tsbuildinfo
+.env
+.env.*
